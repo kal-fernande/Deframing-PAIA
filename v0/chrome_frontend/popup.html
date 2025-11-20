@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My GPT Wrapper</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      margin: 10px;
+      width: 300px;
+    }
+    textarea {
+      width: 100%;
+      height: 100px;
+      box-sizing: border-box;
+      resize: vertical;
+    }
+    button {
+      margin-top: 8px;
+      padding: 6px 10px;
+      width: 100%;
+      cursor: pointer;
+    }
+    #status {
+      margin-top: 8px;
+      font-size: 0.85rem;
+      color: #555;
+      white-space: pre-wrap;
+    }
+  </style>
+</head>
+<body>
+  <h3>My GPT Wrapper</h3>
+  <textarea id="promptInput" placeholder="Type your prompt here..."></textarea>
+  <button id="sendBtn">Send</button>
+  <div id="status"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
